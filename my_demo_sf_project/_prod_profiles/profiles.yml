@@ -1,0 +1,13 @@
+my_demo_sf_project:
+  outputs:
+    dev:
+      account: "{{ env_var('SNOWFLAKE_ACCOUNT') }}"
+      database: instructor1_db
+      private_key_path: "{{ env_var('PRIVATE_KEY') }}"
+      role: accountadmin
+      schema: "DBT_{{ env_var('DBT_ENV_NAME') | upper | trim }}"
+      threads: 1
+      type: snowflake
+      user: "{{ env_var('DBT_USER') }}"
+      warehouse: instructor1_wh
+  target: dev

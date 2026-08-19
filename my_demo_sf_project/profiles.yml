@@ -1,0 +1,13 @@
+my_demo_sf_project:
+  outputs:
+    dev:
+      account: sfedu03-ngb38843
+      database: instructor1_db
+      private_key_path: /Users/hlim/.snowflake/keys/rsa_key.p8
+      role: accountadmin
+      schema: dbt
+      threads: 1
+      type: snowflake
+      user: instructor1
+      warehouse: instructor1_wh
+  target: dev
